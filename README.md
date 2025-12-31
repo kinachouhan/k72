@@ -1,16 +1,39 @@
-# React + Vite
+# Fullscreen Animated Navigation (GSAP)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern **fullscreen animated navigation menu** built using **React, Tailwind CSS, and GSAP**.  
+The navigation opens with a stair-style animation and smooth 3D link transitions, inspired by high-end agency websites.
 
-Currently, two official plugins are available:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
 
-## React Compiler
+## 🚀 Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Fullscreen navigation overlay
+- GSAP timeline-based open & close animations
+- Stairing panel animation effect
+- 3D rotating navigation links
+- Smooth reverse animation on close
+- Fully responsive layout
+- Clean and minimal UI
+- Context-based state management
 
-## Expanding the ESLint configuration
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+
+## 🛠️ Tech Stack
+
+- **React**
+- **Tailwind CSS**
+- **GSAP**
+- **@gsap/react**
+- **Context API**
+
+
+## 🎯 How It Works
+
+- Navigation state is managed using **React Context**
+- When `navOpen` becomes `true`:
+  - Fullscreen nav is displayed
+  - Stair panels animate from bottom to top
+  - Navigation links rotate into view using `rotateX`
+- When closed:
+  - Animations reverse smoothly
+  - DOM visibility is controlled via GSAP timelines
